@@ -1,3 +1,4 @@
+
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,6 +10,7 @@ const PORT = Number(process.env.PORT) || 4173;
 
 const tipos = {
   '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
@@ -16,6 +18,9 @@ const tipos = {
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.ico': 'image/x-icon',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
 };
 
 const server = http.createServer((req, res) => {
@@ -42,6 +47,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, {
       'Content-Type': tipos[path.extname(archivoFinal)] || 'application/octet-stream',
     });
+
     res.end(contenido);
   });
 });
