@@ -8,8 +8,8 @@
 # 🏡 Sistema de Predicción de Precios de Viviendas
 ### Machine Learning | Análisis de Datos | Desarrollo Web
 
-[🌐 Aplicación Web](https://tll3ml-production.up.railway.app) ·
-[⚙️ API Backend](https://lucid-achievement-production-c1a6c8dc.up.railway.app/) ·
+[🌐 Aplicación Web](https://lucid-achievement-production-c1a6c8dc.up.railway.app/) ·
+[⚙️ API Backend](https://tll3ml-production.up.railway.app) ·
 [🌳 Random Forest](https://tll3ml-predic.streamlit.app/) ·
 [📂 Repositorio](https://joseismael25.github.io/tll3_ml)
 
