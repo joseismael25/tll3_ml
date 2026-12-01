@@ -6,12 +6,6 @@
 
 [🌐 Proyecto principal](lucid-achievement-production-c1a6c8dc.up.railway.app) · [📊 API Backend](tll3ml-production.up.railway.app) · [🌳 Random Forest](tll3ml-predic.streamlit.app) · [👁️ Visión Artificial](https://tll3ml-computervision.vercel.app/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-412991?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
 </div>
 
 ---
