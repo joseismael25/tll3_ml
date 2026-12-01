@@ -4,7 +4,7 @@
 
 ### Desarrollo de soluciones inteligentes mediante Python, análisis de datos y aprendizaje automático.
 
-[🌐 Proyecto principal](lucid-achievement-production-c1a6c8dc.up.railway.app) · [📊 API Backend](tll3ml-production.up.railway.app) · [🌳 Random Forest](tll3ml-predic.streamlit.app) · [👁️ Visión Artificial](https://tll3ml-computervision.vercel.app/)
+[🌐 Proyecto principal](https://lucid-achievement-production-c1a6c8dc.up.railway.app/) · [📊 API Backend](https://tll3ml-production.up.railway.app/) · [🌳 Random Forest](https://tll3ml-predic.streamlit.app/) · [👁️ Visión Artificial](https://tll3ml-computervision.vercel.app/)
 
 </div>
 
