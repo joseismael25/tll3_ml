@@ -1,147 +1,129 @@
+ <div align="center">
 
-<!-- ================================================= -->
-<!-- ENLACES DEL PROYECTO: REEMPLAZAR POR LOS ORIGINALES -->
-<!-- ================================================= -->
+# 🚀 TLL3 | Machine Learning & Data Science
 
-<div align="center">
+### Desarrollo de soluciones inteligentes mediante Python, análisis de datos y aprendizaje automático.
 
-# 🏡 Sistema de Predicción de Precios de Viviendas
-### Machine Learning | Análisis de Datos | Desarrollo Web
+[🌐 Proyecto principal](lucid-achievement-production-c1a6c8dc.up.railway.app) · [📊 API Backend](tll3ml-production.up.railway.app) · [🌳 Random Forest](tll3ml-predic.streamlit.app) · [👁️ Visión Artificial](https://tll3ml-computervision.vercel.app/)
 
-[🌐 Aplicación Web](https://lucid-achievement-production-c1a6c8dc.up.railway.app/) ·
-[⚙️ API Backend](https://tll3ml-production.up.railway.app) ·
-[🌳 Random Forest](https://tll3ml-predic.streamlit.app/) ·
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-412991?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 </div>
 
 ---
 
-## 📌 Descripción del proyecto
+## 📌 Sobre el proyecto
 
-Este proyecto consiste en el desarrollo de un sistema de Machine Learning que permite realizar predicciones a partir de modelos de aprendizaje automático.
+**TLL3 - Machine Learning** es un proyecto académico enfocado en el desarrollo e implementación de soluciones basadas en programación, análisis de datos y aprendizaje automático.
 
-El proyecto integra diferentes tecnologías para el procesamiento de datos, entrenamiento de modelos y desarrollo de interfaces web que permiten interactuar con las predicciones.
+El repositorio reúne diferentes ejercicios y aplicaciones que permiten explorar el procesamiento de información, el entrenamiento de modelos predictivos y la integración de tecnologías para construir soluciones funcionales.
 
-Se encuentra dividido en dos módulos principales:
+El proyecto está organizado en módulos independientes, cada uno con un propósito específico y sus propias herramientas de desarrollo.
 
-- **Regresión Lineal:** aplicación web que permite realizar predicciones de precios de viviendas mediante un modelo de regresión lineal.
-- **Random Forest:** aplicación desarrollada con Streamlit que permite realizar predicciones utilizando un modelo de clasificación basado en Random Forest.
+### 🎯 Objetivos
 
-El objetivo es aplicar los conocimientos de análisis de datos, programación Python y Machine Learning en soluciones funcionales.
-
----
-
-## 🚀 Tecnologías utilizadas
-
-### Backend
-- Python 3.12
-- FastAPI
-- Uvicorn
-- Scikit-learn
-- Pandas
-- NumPy
-- Joblib
-
-### Frontend
-- React 18
-- JavaScript
-- Vite
-- Bootstrap 5
-- Bootstrap Icons
-- Node.js
-
-### Machine Learning
-- Linear Regression
-- Random Forest
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
-
-### Despliegue
-- Railway
-- Streamlit Community Cloud
-- Git
-- GitHub
+- Explorar técnicas de procesamiento y análisis de datos.
+- Implementar algoritmos de aprendizaje automático.
+- Desarrollar modelos de regresión y clasificación.
+- Construir aplicaciones que permitan interactuar con modelos predictivos.
+- Consumir y procesar información desde diferentes fuentes.
+- Aplicar herramientas de desarrollo y despliegue de aplicaciones.
 
 ---
 
-## 📁 Estructura del proyecto
+## 🧩 Módulos del proyecto
 
-```text
-ml_models/
-│
-├── linear_regression/
-│   │
-│   ├── backend/
-│   │   ├── main.py
-│   │   ├── train.py
-│   │   ├── requirements.txt
-│   │   ├── Dockerfile
-│   │   └── model/
-│   │       └── linear_model.joblib
-│   │
-│   └── frontend/
-│       ├── src/
-│       │   ├── components/
-│       │   ├── services/
-│       │   ├── App.jsx
-│       │   └── main.jsx
-│       │
-│       ├── public/
-│       ├── package.json
-│       ├── package-lock.json
-│       ├── Dockerfile
-│       ├── server.js
-│       └── index.html
-│
-└── random_forest/
-    │
-    ├── data/
-    ├── models/
-    ├── requirements.txt
-    ├── 1.Generar_dataset.py
-    ├── 2.Entrenar_modelo.py
-    └── 3.Predecir_enfermedad.py
-```
+### 1. 📂 Carga y procesamiento de datos
+
+Carpeta: `data_load/`
+
+Contiene ejercicios prácticos desarrollados mediante Jupyter Notebook para explorar diferentes formas de obtener y trabajar con información.
+
+| Archivo | Descripción |
+|---|---|
+| `1.load_excel.ipynb` | Carga y manipulación de archivos Excel con Pandas. |
+| `2.load_csv.ipynb` | Ejercicios de carga de archivos CSV. |
+| `3.load_api.ipynb` | Prácticas de obtención de información mediante API. |
+| `4.load_webscraping.ipynb` | Ejercicios de extracción de información web. |
+
+También incluye un conjunto de datos:
+
+`data/dataset_ventas.xlsx`
+
+**Herramientas:** Python, Pandas, Jupyter Notebook y OpenPyXL.
 
 ---
 
-# 📈 Módulo 1: Regresión Lineal
+### 2. 📈 Regresión Lineal
 
-## ¿En qué consiste?
+Carpeta: `ml_models/linear_regression/`
 
-Este módulo utiliza un algoritmo de Regresión Lineal para estimar el precio de una vivienda a partir de su superficie en metros cuadrados.
+Este módulo implementa un modelo de Regresión Lineal para estimar precios de viviendas utilizando como variable de entrada la superficie en metros cuadrados.
 
-El sistema está compuesto por dos partes:
+Está compuesto por dos aplicaciones:
 
 **Backend – FastAPI**
 
-Se encarga de recibir los datos enviados desde el frontend, utilizar el modelo previamente entrenado y devolver el resultado de la predicción mediante una API REST.
+Se encarga de:
+- Entrenar y almacenar el modelo.
+- Recibir los datos enviados por el frontend.
+- Procesar las solicitudes de predicción.
+- Devolver los resultados mediante una API REST.
 
 **Frontend – React**
 
-Proporciona una interfaz gráfica donde el usuario puede ingresar los datos de la vivienda y consultar el precio estimado.
+Permite al usuario:
+- Ingresar la superficie de una vivienda.
+- Enviar los datos al backend.
+- Consultar el precio estimado.
+- Visualizar el resultado de la predicción.
 
-### 🔄 Funcionamiento
+**Tecnologías utilizadas:**
 
-1. El usuario ingresa los datos en el formulario.
-2. React recopila la información.
-3. Se realiza una solicitud al backend mediante la API.
-4. FastAPI recibe los datos.
-5. El modelo de Regresión Lineal procesa la información.
-6. El backend devuelve la predicción.
-7. El frontend muestra el resultado al usuario.
+- Python
+- FastAPI
+- Scikit-learn
+- NumPy
+- Joblib
+- React 18
+- Vite
+- Bootstrap 5
+- JavaScript
 
-### ⚙️ Ejecutar el backend localmente
+#### Estructura
 
-Ubicarse en la carpeta:
-
-```bash
-cd ml_models/linear_regression/backend
+```text
+linear_regression/
+├── backend/
+│   ├── model/
+│   │   └── linear_model.joblib
+│   ├── main.py
+│   ├── train.py
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+└── frontend/
+    ├── src/
+    │   ├── components/
+    │   ├── services/
+    │   ├── App.jsx
+    │   └── main.jsx
+    ├── package.json
+    ├── package-lock.json
+    ├── index.html
+    ├── server.js
+    └── Dockerfile
 ```
 
-Crear un entorno virtual:
+#### Ejecutar localmente
+
+**Backend**
+
+Desde la carpeta `ml_models/linear_regression/backend`:
 
 ```bash
 python -m venv venv
@@ -153,7 +135,7 @@ Activar el entorno virtual en Windows:
 venv\Scripts\activate
 ```
 
-Instalar las dependencias:
+Instalar dependencias:
 
 ```bash
 pip install -r requirements.txt
@@ -165,7 +147,7 @@ Entrenar el modelo:
 python train.py
 ```
 
-Iniciar FastAPI:
+Iniciar el servidor:
 
 ```bash
 uvicorn main:app --reload
@@ -177,63 +159,80 @@ Documentación de la API:
 http://127.0.0.1:8000/docs
 ```
 
-Comprobación del servicio:
+**Frontend**
 
-```text
-http://127.0.0.1:8000/health
-```
-
-### 💻 Ejecutar el frontend localmente
-
-Ubicarse en la carpeta:
-
-```bash
-cd ml_models/linear_regression/frontend
-```
-
-Instalar las dependencias:
+Desde la carpeta `ml_models/linear_regression/frontend`:
 
 ```bash
 npm install
 ```
 
-Iniciar el servidor de desarrollo:
-
-```bash
-npm run dev
-```
-
-**Variable de entorno del frontend:**
+Crear un archivo `.env` con la dirección del backend:
 
 ```env
 VITE_API_URL=http://127.0.0.1:8000
 ```
 
----
-
-# 🌳 Módulo 2: Random Forest
-
-## ¿En qué consiste?
-
-Este módulo implementa un modelo de Machine Learning basado en Random Forest, un algoritmo de aprendizaje supervisado que utiliza múltiples árboles de decisión para realizar predicciones.
-
-La aplicación permite trabajar con datos relacionados con variables médicas y realizar predicciones mediante el modelo entrenado.
-
-### 📊 Componentes principales
-
-- **Generación del dataset:** permite crear los datos utilizados para el entrenamiento.
-- **Entrenamiento:** procesa los datos y genera el modelo Random Forest.
-- **Predicción:** permite ingresar información y obtener resultados mediante una interfaz desarrollada con Streamlit.
-
-### ⚙️ Ejecutar localmente
-
-Ubicarse en la carpeta:
+Iniciar la aplicación:
 
 ```bash
-cd ml_models/random_forest
+npm run dev
 ```
 
-Crear un entorno virtual:
+---
+
+### 3. 🌳 Random Forest
+
+Carpeta: `ml_models/random_forest/`
+
+Este módulo implementa un algoritmo de clasificación basado en Random Forest, utilizando un conjunto de datos sintéticos relacionados con variables clínicas.
+
+El proceso está dividido en tres etapas:
+
+| Archivo | Función |
+|---|---|
+| `1.Crear_dataset.py` | Generación del conjunto de datos. |
+| `2.Entrenar_modelo.py` | Entrenamiento y evaluación del modelo Random Forest. |
+| `3.Predecir_enfermedad.py` | Interfaz interactiva para realizar predicciones. |
+
+**Características principales:**
+
+- Generación de datos sintéticos.
+- Preparación de variables.
+- Entrenamiento de múltiples árboles de decisión.
+- Evaluación del modelo.
+- Clasificación de cinco categorías: infarto, neumonía, gripe, ansiedad y gastroenteritis.
+- Visualización de resultados mediante Streamlit.
+
+**Tecnologías utilizadas:**
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- Streamlit
+- Plotly
+
+#### Estructura
+
+```text
+random_forest/
+├── data/
+│   └── dataset_medico_ampliado.csv
+│
+├── models/
+│   └── modelo_random_forest_ampliado.pkl
+│
+├── 1.Crear_dataset.py
+├── 2.Entrenar_modelo.py
+├── 3.Predecir_enfermedad.py
+└── requirements.txt
+```
+
+#### Ejecutar localmente
+
+Desde la carpeta `ml_models/random_forest`:
 
 ```bash
 python -m venv venv
@@ -251,61 +250,242 @@ Instalar dependencias:
 pip install -r requirements.txt
 ```
 
-Ejecutar la aplicación:
+**Paso 1. Generar los datos:**
+
+```bash
+python 1.Crear_dataset.py
+```
+
+**Paso 2. Entrenar el modelo:**
+
+```bash
+python 2.Entrenar_modelo.py
+```
+
+**Paso 3. Iniciar la aplicación:**
 
 ```bash
 streamlit run 3.Predecir_enfermedad.py
 ```
 
-**Importante:** las predicciones de este módulo tienen fines académicos y demostrativos. No constituyen diagnósticos médicos ni sustituyen la valoración de un profesional de la salud.
+> ⚠️ **Aviso:** Este módulo utiliza datos sintéticos y tiene fines exclusivamente académicos y demostrativos. Sus resultados no representan diagnósticos médicos reales ni sustituyen la valoración de un profesional de salud.
 
 ---
 
-# ☁️ Despliegue del proyecto
+### 4. 👁️ Visión Artificial
 
-El proyecto utiliza diferentes plataformas para publicar sus aplicaciones.
+Carpeta: `ml_models/computer_vision/vision_rostros_vercel/`
 
-| Componente | Plataforma |
+Este módulo permite detectar rostros mediante técnicas de visión por computadora.
+
+La aplicación web utiliza OpenCV.js y un clasificador Haar Cascade para analizar imágenes y detectar rostros.
+
+**Funcionalidades:**
+
+- Encender la cámara del dispositivo.
+- Cambiar entre cámaras disponibles.
+- Apagar la cámara.
+- Cargar imágenes desde el computador.
+- Detectar rostros en tiempo real.
+- Mostrar los rostros identificados mediante rectángulos.
+- Visualizar la cantidad de rostros detectados.
+
+**Tecnologías utilizadas:**
+
+- HTML5
+- Bootstrap 5
+- JavaScript
+- OpenCV.js
+- Haar Cascade
+- Vercel
+
+#### Estructura
+
+```text
+computer_vision/
+└── vision_rostros_vercel/
+    ├── assets/
+    │   ├── haarcascade_frontalface_default.xml
+    │   └── rostros.webp
+    │
+    ├── app.js
+    └── index.html
+```
+
+#### Ejecución local
+
+Ubicarse en la carpeta:
+
+```bash
+cd ml_models/computer_vision/vision_rostros_vercel
+```
+
+Iniciar un servidor local:
+
+```bash
+python -m http.server 5500
+```
+
+Abrir en el navegador:
+
+```text
+http://localhost:5500
+```
+
+Para utilizar la cámara, se deben conceder los permisos correspondientes al navegador.
+
+La aplicación utiliza OpenCV.js desde su CDN, por lo que necesita conexión a internet para cargar la librería.
+
+---
+
+### 5. 🤖 Chatbot de Telegram
+
+Carpeta: `ml_models/chat_bot/`
+
+Este módulo contiene un chatbot básico desarrollado en Python mediante la biblioteca `pyTelegramBotAPI`.
+
+**Funcionalidades:**
+
+- Respuesta al comando `/start`.
+- Respuesta al comando `/help`.
+- Recepción de mensajes de texto.
+- Respuesta automática a los mensajes recibidos.
+
+Archivo principal:
+
+```text
+chat_bot/
+└── bot.py
+```
+
+El bot utiliza la API de Telegram para recibir y responder mensajes.
+
+> Para ejecutar este módulo es necesario configurar un token válido de Telegram de forma segura y tener instalada la biblioteca correspondiente.
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+| Categoría | Tecnologías |
 |---|---|
-| Backend FastAPI | Railway |
-| Frontend React | Railway |
-| Random Forest | Streamlit Community Cloud |
-| Repositorio | GitHub |
-
-### Enlaces de acceso
-
-- 🌐 Aplicación web: REEMPLAZAR
-- ⚙️ API Backend: REEMPLAZAR
-- 📖 Documentación FastAPI: REEMPLAZAR
-- 🌳 Aplicación Random Forest: REEMPLAZAR
-- 📂 Repositorio GitHub: REEMPLAZAR
+| Lenguaje principal | Python |
+| Análisis de datos | Pandas, NumPy |
+| Entorno de trabajo | Jupyter Notebook |
+| Machine Learning | Scikit-learn |
+| Modelos predictivos | Linear Regression, Random Forest |
+| Backend | FastAPI, Uvicorn |
+| Frontend | React, JavaScript, Bootstrap |
+| Aplicaciones interactivas | Streamlit |
+| Visión artificial | OpenCV.js, Haar Cascade |
+| Chatbot | Telegram Bot API, pyTelegramBotAPI |
+| Visualización | Plotly |
+| Contenedores | Docker |
+| Control de versiones | Git y GitHub |
+| Despliegue | Railway, Streamlit Community Cloud y Vercel |
 
 ---
 
-# 👨‍💻 Autor
+## 📁 Estructura general del repositorio
 
-**José Ismael Díaz Vidarte**
+```text
+tll3_ml/
+│
+├── data_load/
+│   ├── data/
+│   │   └── dataset_ventas.xlsx
+│   ├── 1.load_excel.ipynb
+│   ├── 2.load_csv.ipynb
+│   ├── 3.load_api.ipynb
+│   └── 4.load_webscraping.ipynb
+│
+├── ml_models/
+│   │
+│   ├── chat_bot/
+│   │   └── bot.py
+│   │
+│   ├── computer_vision/
+│   │   └── vision_rostros_vercel/
+│   │       ├── assets/
+│   │       ├── app.js
+│   │       └── index.html
+│   │
+│   ├── linear_regression/
+│   │   ├── backend/
+│   │   └── frontend/
+│   │
+│   └── random_forest/
+│       ├── data/
+│       ├── models/
+│       ├── 1.Crear_dataset.py
+│       ├── 2.Entrenar_modelo.py
+│       ├── 3.Predecir_enfermedad.py
+│       └── requirements.txt
+│
+├── .gitignore
+├── DEPLOY.md
+└── README.md
+```
 
-Aprendiz del programa Análisis y Desarrollo de Software (ADSO).
+---
 
-Proyecto académico orientado al desarrollo de aplicaciones mediante Python, análisis de datos y Machine Learning.
+## ☁️ Despliegue de aplicaciones
 
-### 🎯 Objetivos de aprendizaje
+El repositorio contempla diferentes plataformas para publicar los módulos del proyecto.
 
-- Aplicar algoritmos de Machine Learning.
-- Procesar y preparar conjuntos de datos.
-- Entrenar y utilizar modelos predictivos.
-- Desarrollar servicios web con FastAPI.
-- Construir interfaces con React y Bootstrap.
-- Integrar aplicaciones mediante APIs REST.
-- Implementar aplicaciones en plataformas de despliegue.
+| Módulo | Plataforma |
+|---|---|
+| Backend de Regresión Lineal | Railway |
+| Frontend de Regresión Lineal | Railway |
+| Random Forest | Streamlit Community Cloud |
+| Visión Artificial | Vercel |
+
+### Enlaces de las aplicaciones
+
+| Recurso | Enlace |
+|---|---|
+| Aplicación de Regresión Lineal | [Ver aplicación](https://REEMPLAZAR-LINK) |
+| API de Regresión Lineal | [Ver API](https://REEMPLAZAR-LINK) |
+| Documentación de FastAPI | [Ver documentación](https://REEMPLAZAR-LINK) |
+| Aplicación Random Forest | [Ver aplicación](https://REEMPLAZAR-LINK) |
+| Detector de rostros | [Ver aplicación](https://REEMPLAZAR-LINK) |
+| Repositorio GitHub | [Ver código fuente](https://REEMPLAZAR-LINK) |
+
+Para conocer los pasos de publicación y configuración de cada servicio, consulta el archivo `DEPLOY.md`.
+
+---
+
+## 🔐 Seguridad y buenas prácticas
+
+- No publicar tokens, contraseñas ni claves privadas en el repositorio.
+- Utilizar variables de entorno para configurar credenciales.
+- Mantener separados los módulos y sus dependencias.
+- Evitar subir entornos virtuales y carpetas `node_modules`.
+- Mantener organizados los archivos y conjuntos de datos.
+- Validar la información antes de procesarla.
+- Documentar los cambios y funcionalidades del proyecto.
+
+---
+
+## 👨‍💻 Autor
+
+<div align="center">
+
+### José Ismael Díaz Vidarte
+
+**Aprendiz de Análisis y Desarrollo de Software (ADSO)**
+
+Proyecto académico enfocado en programación, análisis de datos, Machine Learning y desarrollo de aplicaciones.
+
+</div>
 
 ---
 
 <div align="center">
 
-**Desarrollado como proyecto de aprendizaje en Análisis y Desarrollo de Software.**
+### 🚀 TLL3 | Machine Learning
 
-🚀 Python · Machine Learning · React · FastAPI
+*Aprender, desarrollar e implementar soluciones tecnológicas.*
+
+**Python · Data Science · Machine Learning · Desarrollo Web**
 
 </div>
